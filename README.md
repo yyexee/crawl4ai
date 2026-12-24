@@ -12,50 +12,33 @@
 
 ---
 
-## What it does
+## What it is
 
-- Compare agent frameworks with transparent scores
-- Task → recommended agent stack
-- Bundled snapshot CSV
+A complete software-development methodology for your coding agents, built on a set of composable skills and a short set of instructions that make sure your agent actually uses them.
+
+## How it works
+
+- Brainstorm → plan → implement → review, each step backed by a skill
+- Skills load automatically when the task matches
+- Works with Claude Code, Codex, Cursor, Gemini CLI and other coding agents
+- Keeps the human in the loop at the decision points
+
+## What's inside
+
+- Core skills — planning, TDD, debugging, code review, verification
+- A tiny bootstrap instruction file for each host
+- Examples and prompts for real projects
 
 ## Quick start
 
 ```bash
 git clone https://github.com/yyexee/ai-agents
 cd ai-agents
-pip install -r requirements.txt
-python -m ai_agents rank
+python -m ai_agents --help
 ```
-
-## Sample output
-
-```text
-AutoGPT 88 | hermes-agent 84 | firecrawl 79 | superpowers 76
-```
-
-## Ecosystem
-
-Top open-source projects in this space (bundled snapshot): superpowers (341,000★), hermes-agent (274,000★), firecrawl (222,000★), AutoGPT (188,000★), ponytail (217,000★)
 
 ## FAQ
 
-**What are AI agents?** — LLM-driven systems that plan and call tools to finish tasks.
-**How are agents scored?** — Weighted autonomy/tooling/memory/cost percentiles.
-**Is this investment advice?** — No. Educational use only.
-
-## Citation
-
-```bibtex
-@software{ai_agents,
-  title = {AI Agents},
-  author = {yyexee},
-  year = {2026},
-  url = {https://github.com/yyexee/ai-agents}
-}
-```
-
-Code: https://github.com/yyexee/ai-agents
-
-## Disclaimer
-
-Educational and informational use only.
+**What is this?** — A methodology + skill pack that turns a coding agent into a disciplined engineering workflow.
+**Is it tied to one model?** — No — any capable coding agent can use it.
+**Do I have to follow every step?** — No — the skills are composable; take what helps.
