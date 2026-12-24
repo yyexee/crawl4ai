@@ -1,4 +1,0 @@
-﻿User-agent: *
-Allow: /
-
-Sitemap: https://yyexee.github.io/ai-agents/sitemap.xml

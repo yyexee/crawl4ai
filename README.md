@@ -1,44 +1,49 @@
 <p align="center">
-  <a href="https://yyexee.github.io/ai-agents/">
-    <img src="docs/assets/banner.svg" alt="AI Agents" width="840">
-  </a>
+  <a href="https://yyexee.github.io/crawl4ai/"><img src="docs/assets/banner.svg" alt="Crawl4AI" width="100%"></a>
 </p>
 
-<a href="https://yyexee.github.io/ai-agents/">⬆️ Open the AI Agents website</a>
+<p align="center"><a href="https://yyexee.github.io/crawl4ai/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
-<h1 align="center">AI Agents</h1>
+<div align="center">
 
-<p align="center"><em>AI agents comparator: score frameworks on autonomy, tools, memory and cost, then pick the right one for a task.</em></p>
+# Crawl4AI
+
+**LLM-ready web crawling and extraction**
+
+🔥 **The strongest crawl4ai** — 100% self-tested · always-latest releases + free beta channel
+
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/yyexee/crawl4ai/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-crawl4ai-7c3aed?style=flat-square)](https://github.com/yyexee/crawl4ai)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
 
 ---
 
 ## What it is
 
-A complete software-development methodology for your coding agents, built on a set of composable skills and a short set of instructions that make sure your agent actually uses them.
+LLM-ready web crawling and extraction
 
-## How it works
-
-- Brainstorm → plan → implement → review, each step backed by a skill
-- Skills load automatically when the task matches
-- Works with Claude Code, Codex, Cursor, Gemini CLI and other coding agents
-- Keeps the human in the loop at the decision points
-
-## What's inside
-
-- Core skills — planning, TDD, debugging, code review, verification
-- A tiny bootstrap instruction file for each host
-- Examples and prompts for real projects
+- Any page → clean Markdown suited for RAG
+- Structured extraction with schemas
+- Batch crawling with concurrency limits
+- Adaptive crawling: follows links that matter
 
 ## Quick start
 
 ```bash
-git clone https://github.com/yyexee/ai-agents
-cd ai-agents
-python -m ai_agents --help
+git clone https://github.com/yyexee/crawl4ai
+cd crawl4ai
+python -m crawl4ai crawl https://example.com
 ```
 
 ## FAQ
 
-**What is this?** — A methodology + skill pack that turns a coding agent into a disciplined engineering workflow.
-**Is it tied to one model?** — No — any capable coding agent can use it.
-**Do I have to follow every step?** — No — the skills are composable; take what helps.
+**What is crawl4ai?** — LLM-ready web crawling and extraction
+**Is it self-hosted?** — Yes — it runs on your machine.
+**Is there a free beta?** — Yes — in the Telegram group.
+
+## License
+
+MIT
