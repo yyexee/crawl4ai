@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yyexee.github.io/crawl4ai/"><img src="docs/assets/banner.svg" alt="Crawl4AI" width="100%"></a>
+  <a href="https://yyexee.github.io/crawl4ai/"><img src="https://github.com/yyexee/crawl4ai/raw/main/docs/assets/banner.svg" alt="Crawl4AI" width="100%"></a>
 </p>
 
 <p align="center"><a href="https://yyexee.github.io/crawl4ai/"><b>⬆ Essential Tutorial Docs</b></a></p>
